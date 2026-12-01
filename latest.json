@@ -1,0 +1,10 @@
+{
+  "version": "0.7.0",
+  "sha256": "805add95f04d9a5a036a0fe29953c63e27258f974fe4bf57330115ed7ae5c274",
+  "size": 119217820,
+  "parts": [
+    "part1",
+    "part2",
+    "part3"
+  ]
+}
