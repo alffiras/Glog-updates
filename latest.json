@@ -1,7 +1,7 @@
 {
-  "version": "0.7.1",
-  "sha256": "83f0c447f1e3234a03a5d75852a4304a27595341de76041fadb143e34bc009a9",
-  "size": 119236732,
+  "version": "0.8.3",
+  "sha256": "845b8ad10d3556c6a583c9eb87bf215a8dc0643ce9c73b90930575b3d1305ff4",
+  "size": 119232515,
   "parts": [
     "part1",
     "part2",
