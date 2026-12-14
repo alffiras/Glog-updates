@@ -2,8 +2,8 @@
   "version": "0.8.4",
   "builds": {
     "arm64": {
-      "sha256": "844ae977b4428ad4abaa8fb3256b1e51af93a853a1ed9d641e6c346408e18e9c",
-      "size": 137863435,
+      "sha256": "f281b5aa9c2e58235ec4df1bc2463ebf6a541470d74b45a2fd7b0a2c9ccd1ac9",
+      "size": 137863527,
       "parts": [
         "part1",
         "part2",
@@ -11,8 +11,8 @@
       ]
     },
     "x64": {
-      "sha256": "65205459130a2d7a9298a7680f7a4a71f77c64f57e64920253cd8452f79ddca6",
-      "size": 145019086,
+      "sha256": "c1dddd5ab190bc2875c6ac7a805e1edce9e5dd6bc9e0e8fdce0e4056555f0263",
+      "size": 145019176,
       "parts": [
         "part1",
         "part2",
