@@ -1,0 +1,24 @@
+{
+  "version": "0.8.4",
+  "builds": {
+    "arm64": {
+      "sha256": "844ae977b4428ad4abaa8fb3256b1e51af93a853a1ed9d641e6c346408e18e9c",
+      "size": 137863435,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ]
+    },
+    "x64": {
+      "sha256": "65205459130a2d7a9298a7680f7a4a71f77c64f57e64920253cd8452f79ddca6",
+      "size": 145019086,
+      "parts": [
+        "part1",
+        "part2",
+        "part3",
+        "part4"
+      ]
+    }
+  }
+}
